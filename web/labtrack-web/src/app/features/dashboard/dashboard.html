@@ -1,0 +1,18 @@
+<app-page-header title="Dashboard" subtitle="Resumen general del laboratorio">
+  <button mat-flat-button>
+    <mat-icon>add</mat-icon>
+    Nuevo registro
+  </button>
+</app-page-header>
+
+<section class="stats">
+  @for (stat of stats; track stat.label) {
+    <mat-card appearance="outlined" class="stat">
+      <mat-icon class="stat-icon">{{ stat.icon }}</mat-icon>
+      <div>
+        <div class="stat-value">{{ stat.value }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+      </div>
+    </mat-card>
+  }
+</section>
